@@ -1,1 +1,6 @@
-Welcome to the locasearch2 wiki!
+# 目次
+1. [[Project OverView]]
+2. [[動作環境]]
+3. [[パッケージ]]
+4. [[各ディレクトリ]]
+5. [[プロジェクトFAQ]]
