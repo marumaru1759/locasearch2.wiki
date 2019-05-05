@@ -10,4 +10,4 @@ Nginx 1.14.2
 * Node v10.15
 * npm 6.5.0
 * vue/cli@3.2.1
-* webpack 
+* webpack 3.6.0
